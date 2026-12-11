@@ -127,7 +127,7 @@ E-Mail: denis.matignon[at]isae-supaero.fr
 - Philipp Schulze, TU Berlin :de:
 - Felix Schwenninger, University of Twente :netherlands:
 - Nathanael Skrepek, University of Twente :netherlands:
-- Vaibhav Kumar Singh, TU Ilmenau :de:
+- Vaibhav Kumar Singh, TU Chemnitz :de:
 - Tatjana Stykel, University of Augsburg :de:
 - Stephan Trenn, University of Groningen :netherlands:
 - Claudia Totzeck, University of Wuppertal :de:
